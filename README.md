@@ -485,6 +485,8 @@ A curated list of awesome research papers, projects, code, datasets, workshops, 
 
 
 
+- Tattoo Stencil Online - 100% client-side virtual tattoo skin try-on with 3D limb wrap, 1-to-10-year healed ink aging simulation, and 1:1 thermal stencil export (zero uploads, no signup). [Demo](https://tattoostencilonline.com/tattoo-try-on), [Code](https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator)
+
 ## Related Repositories
 
 - [awesome-fashion-ai](https://github.com/ayushidalmia/awesome-fashion-ai)
