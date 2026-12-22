@@ -486,6 +486,7 @@ A curated list of awesome research papers, projects, code, datasets, workshops, 
 - Tattoo Stencil Online - 100% client-side virtual tattoo skin try-on with 3D limb wrap, 1-to-10-year healed ink aging simulation, and 1:1 thermal stencil export (zero uploads, no signup). [Demo](https://tattoostencilonline.com/tattoo-try-on), [Code](https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator)
 - Fooocus.one AI Clothes Changer - browser-based outfit changer supporting both garment flat-lay uploads and text prompts, with single-panel switching across four models (Nano Banana Pro, GPT Image 2, Seedream 5 Pro, and Nano Banana). Free welcome/daily credits on signup. [Business/Demo](https://fooocus.one/apps/ai-clothes-changer)
 - iKawn Mirror - live virtual try-on for garments on the user's own camera feed, with garment changes during a session. API with web, iOS and Android SDKs, plus a separate photo try-on API. Free 15-second browser demo after sign-in. [Business](https://ikawn.com/mirror/), [Demo](https://ikawn.com/mirror/live-demo/), [Docs](https://platform.ikawn.com/documentation)
+- PixGT - AI e-commerce visual studio for virtual clothing try-on, model swapping, accessory try-on, pose variation, and product scene generation. [Business](https://www.pixgt.cn)
 
 ## Related Repositories
 
