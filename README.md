@@ -488,6 +488,7 @@ A curated list of awesome research papers, projects, code, datasets, workshops, 
 - iKawn Mirror - live virtual try-on for garments on the user's own camera feed, with garment changes during a session. API with web, iOS and Android SDKs, plus a separate photo try-on API. Free 15-second browser demo after sign-in. [Business](https://ikawn.com/mirror/), [Demo](https://ikawn.com/mirror/live-demo/), [Docs](https://platform.ikawn.com/documentation)
 - PixGT - AI e-commerce visual studio for virtual clothing try-on, model swapping, accessory try-on, pose variation, and product scene generation. [Business](https://www.pixgt.cn)
 - TryOn Virtual - virtual try-on for online stores: real-time AR in the browser for eyewear, watches, earrings, necklaces and bracelets, and AI photo try-on for clothes, shoes, bags, rings and beauty. Shopify app, WooCommerce plugin, and a REST API with an open-source TypeScript client. [Business](https://tryonvirtual.com), [Demo](https://tryonvirtual.com/#playground), [API](https://docs.tryonvirtual.com), [Code](https://github.com/tryonvirtual/virtual-try-on-js)
+- FastFaceSwap Live Try-On - real-time outfit try-on (jackets, blazers, formalwear) on the user's own webcam feed, rendered on cloud GPUs. Works in the browser or as a virtual camera in Zoom, Google Meet, Discord and OBS, and outfits can be switched mid-session without dropping the feed. 60-second free trial after sign-in. [Business/Demo](https://fastfaceswap.live/)
 
 ## Related Repositories
 
