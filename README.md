@@ -487,6 +487,7 @@ A curated list of awesome research papers, projects, code, datasets, workshops, 
 - Fooocus.one AI Clothes Changer - browser-based outfit changer supporting both garment flat-lay uploads and text prompts, with single-panel switching across four models (Nano Banana Pro, GPT Image 2, Seedream 5 Pro, and Nano Banana). Free welcome/daily credits on signup. [Business/Demo](https://fooocus.one/apps/ai-clothes-changer)
 - iKawn Mirror - live virtual try-on for garments on the user's own camera feed, with garment changes during a session. API with web, iOS and Android SDKs, plus a separate photo try-on API. Free 15-second browser demo after sign-in. [Business](https://ikawn.com/mirror/), [Demo](https://ikawn.com/mirror/live-demo/), [Docs](https://platform.ikawn.com/documentation)
 - PixGT - AI e-commerce visual studio for virtual clothing try-on, model swapping, accessory try-on, pose variation, and product scene generation. [Business](https://www.pixgt.cn)
+- TryOn Virtual - virtual try-on for online stores: real-time AR in the browser for eyewear, watches, earrings, necklaces and bracelets, and AI photo try-on for clothes, shoes, bags, rings and beauty. Shopify app, WooCommerce plugin, and a REST API with an open-source TypeScript client. [Business](https://tryonvirtual.com), [Demo](https://tryonvirtual.com/#playground), [API](https://docs.tryonvirtual.com), [Code](https://github.com/tryonvirtual/virtual-try-on-js)
 
 ## Related Repositories
 
